@@ -60,6 +60,7 @@
     "MLY-EL2G8G",
     "MLY-EM3F9T",
     "MLY-EZZK8B",
+    "MLY-F9VN6B",
     "MLY-FAS4M2",
     "MLY-FG94QH",
     "MLY-FJWGB9",
@@ -123,6 +124,7 @@
     "MLY-V4H2MF",
     "MLY-V8679E",
     "MLY-VBPAD4",
+    "MLY-VDJQG5",
     "MLY-VHYFA3",
     "MLY-VUMSY5",
     "MLY-VVTDM9",
@@ -146,7 +148,8 @@
     "MLY-ZHC7TN",
     "MLY-ZTBMEX",
     "MLY-ZU228T",
-    "MLY-ZW4HKS"
+    "MLY-ZW4HKS",
+    "MLY-ZWRXZ7"
   ],
   "by_image": {
     "pintu (17).webp": "MLY-ZHC7TN",
@@ -295,6 +298,9 @@
     "pintu (160).webp": "MLY-GDTQ76",
     "pintu (161).webp": "MLY-CWW2CH",
     "pintu (162).webp": "MLY-R6UFBD",
-    "pintu (163).webp": "MLY-68F7JS"
+    "pintu (163).webp": "MLY-68F7JS",
+    "pintu (164).webp": "MLY-ZWRXZ7",
+    "pintu (165).webp": "MLY-F9VN6B",
+    "pintu (166).webp": "MLY-VDJQG5"
   }
 }
