@@ -1714,5 +1714,71 @@
     "model": "gemma3:4b",
     "elapsed_sec": 123.6,
     "from_cache": false
+  },
+  "pintu (77).webp::42402::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Jati Cat Duco Emas Mulyoharjo Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Emas",
+    "color": "Emas (Dominan), Krem (Aksen)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan ukiran detail yang rumit dan finishing cat duco emas yang mewah. Pintu ini akan menambah kesan elegan dan berkelas pada ruangan Anda. Desainnya yang timeless cocok untuk berbagai gaya interior klasik.",
+    "extra": "Dua daun pintu dengan dua set handle besi, tepi papan kayu yang terawat.",
+    "seo_alt": "Pintu Jati Ukir Klasik Emas Duco Mulyoharjo Jepara, Detail Ukiran Rumit, Finishing Cat Duco Mewah",
+    "seo_title": "Pintu Jati Emas Cat Duco Klasik Jepara Mulyoharjo",
+    "seo_slug": "pintu-jati-emas-cat-duco-klasik-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "8500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (77).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 82.2,
+    "from_cache": false
+  },
+  "pintu (78).webp::34124::gemma3:4b::v3.3": {
+    "title": "Pintu Kayu Suar Ukiran Klasik Mulyoharjo Jepara",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih, Akcent Warna Kayu Suar",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu kayu suar trembesi ini menampilkan desain ukiran klasik yang detail dan elegan. Finishing cat duco putih memberikan kesan mewah dan timeless. Pintu ini sangat cocok untuk mempercantik rumah Anda dengan sentuhan tradisional yang berkelas.",
+    "extra": "Dua daun pintu dengan handle standar, tepi papan utuh (live edge) dengan detail ukiran rumit.",
+    "seo_alt": "Pintu Kayu Suar Ukiran Klasik Mulyoharjo Jepara Putih, Detail Ukiran, Live Edge, Furniture Klasik",
+    "seo_title": "Pintu Kayu Suar Ukiran Klasik Mulyoharjo",
+    "seo_slug": "pintu-kayu-suar-ukiran-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "8500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (78).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 80.2,
+    "from_cache": false
+  },
+  "pintu (79).webp::22788::gemma3:4b::v3.3": {
+    "title": "Pintu Kayu Suar Ukiran Klasik Warna Krem Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Natural Doff",
+    "color": "Krem dengan aksen ukiran gelap",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu kayu suar trembesi ini menampilkan desain klasik dengan ukiran detail yang elegan. Finishing natural doff memberikan tampilan yang mewah dan timeless. Pintu ini cocok untuk mempercantik rumah Anda dengan sentuhan tradisional yang berkelas.",
+    "extra": "Dua daun pintu dengan handle besi hitam, ukiran floral yang rumit, ideal untuk ruang tamu atau ruang depan.",
+    "seo_alt": "Pintu Kayu Suar Ukiran Klasik Krem Jepara Ukiran Detail Mulyoharjo Furniture",
+    "seo_title": "Pintu Kayu Suar Krem Ukiran Klasik Mulyoharjo",
+    "seo_slug": "pintu-kayu-suar-krem-ukiran-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "8500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (79).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 80.7,
+    "from_cache": false
   }
 }
