@@ -3034,5 +3034,71 @@
     "model": "gemma3:4b",
     "elapsed_sec": 94.2,
     "from_cache": false
+  },
+  "pintu (137).webp::55114::gemma3:4b::v3.3": {
+    "title": "Lemari Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "category": "Lemari",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (dominan), Emas (aksen)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Lemari pintu klasik ini menampilkan desain ukiran detail yang memukau dengan finishing cat duco putih yang elegan. Pintu lemari ini memiliki handle emas yang menambah kesan mewah dan berkelas. Lemari ini akan menjadi pusat perhatian di ruangan manapun.",
+    "extra": "Memiliki 2 pintu dengan 2 handle emas, ukiran detail rumit, cocok untuk ruang tamu atau ruang keluarga.",
+    "seo_alt": "Lemari Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara Mulyoharjo Furniture",
+    "seo_title": "Lemari Pintu Klasik Kayu Jati Cat Duco Putih - Mulyoharjo",
+    "seo_slug": "lemari-pintu-klasik-kayu-jati-cat-duco-putih",
+    "labels": [
+      "Lemari"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (137).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 88.9,
+    "from_cache": false
+  },
+  "pintu (138).webp::59596::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Ukir Jati Cat Duco Emas Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Emas",
+    "color": "Emas (Dominan), Cokelat Madu (Kayu Jati)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik dengan ukiran detail yang rumit, memberikan sentuhan mewah dan elegan pada ruangan Anda. Dibuat dari kayu jati berkualitas tinggi dengan finishing cat duco emas yang berkilau. Cocok untuk mempercantik ruang tamu atau ruang keluarga Anda.",
+    "extra": "Dua daun pintu dengan handle dekoratif, cocok untuk interior klasik atau bergaya Eropa.",
+    "seo_alt": "Pintu Jati Ukir Emas Cat Duco Klasik Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Jati Ukir Emas Cat Duco - Mulyoharjo",
+    "seo_slug": "pintu-jati-ukir-emas-cat-duco",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (138).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 84.7,
+    "from_cache": false
+  },
+  "pintu (139).webp::49850::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Mahoni Cat Duco Gold Leaf Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Gold Leaf",
+    "color": "Emas (Gold Leaf) dengan warna dasar Mahoni",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan detail ukiran yang rumit dan finishing cat duco gold leaf yang mewah. Pintu ini akan menambah sentuhan elegan dan berkelas pada ruangan Anda. Desainnya yang timeless cocok untuk interior rumah mewah atau ruang tamu yang ingin tampil istimewa.",
+    "extra": "Memiliki dua daun pintu dengan handle besi hitam, cocok untuk ruang tamu atau ruang depan.",
+    "seo_alt": "Pintu Kayu Mahoni Cat Duco Gold Leaf Ukiran Klasik Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Mahoni Duco Gold Leaf Klasik Jepara Mulyoharjo",
+    "seo_slug": "pintu-mahoni-duco-gold-leaf-klasik-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu (139).webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 85.6,
+    "from_cache": false
   }
 }
