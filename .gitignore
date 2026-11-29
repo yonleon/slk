@@ -1,0 +1,29 @@
+# File rahasia & kredensial (WAJIB diblokir di semua folder!)
+.env
+.env.txt
+**/.env
+**/.env.txt
+credentials.json
+**/credentials.json
+token.json
+**/token.json
+simpan2/
+chrome_bot_profile/
+
+# Log, jadwal lokal & folder sementara
+posted_log.json
+posted_history.log
+sync_24jam.log
+daily_schedule_state.json
+image_urls_map.json
+images_posted/
+staged_images/
+drafts/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

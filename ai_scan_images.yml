@@ -1,0 +1,342 @@
+name: Mulyoharjo AI Vision Estafet Otomatis (Gemma 3 4B)
+
+on:
+  schedule:
+    # Jaga-jaga setiap 2 jam jika estafet sempat terputus jaringan
+    - cron: "0 */2 * * *"
+  push:
+    paths:
+      - "images/**"
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Model Ollama Vision (default: gemma3:4b)"
+        required: true
+        default: "gemma3:4b"
+        type: choice
+        options:
+          - "gemma3:4b"
+          - "qwen2.5vl:3b"
+      sku_prefix:
+        description: "Prefix kode SKU brand"
+        required: true
+        default: "MLY"
+        type: string
+      product_hint:
+        description: "Konteks produk untuk AI"
+        required: false
+        default: "Produk furniture kayu suar/trembesi, jati, dan mahoni buatan Mulyoharjo Furniture Jepara."
+        type: string
+      limit:
+        description: "Jumlah gambar BARU per run (default: 3 gambar, cepat dan aman)"
+        required: true
+        default: "3"
+        type: string
+      auto_chain:
+        description: "Estafet otomatis sampai semua foto habis?"
+        required: true
+        default: true
+        type: boolean
+
+concurrency:
+  group: ai-vision-scan-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  analyze-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python (dengan pip cache)
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Cek cepat apakah ada foto baru yang belum di-AI
+        id: check_pending
+        run: |
+          mkdir -p images
+          MODEL="${{ inputs.model || 'gemma3:4b' }}"
+          PENDING=$(python local_vision_analyzer.py --images-dir images --model "$MODEL" --count-pending)
+          echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
+          echo "Jumlah foto baru yang perlu dibaca AI: $PENDING"
+
+      - name: Install Pillow dari cache (resize 336px CPU)
+        if: steps.check_pending.outputs.pending != '0'
+        run: pip install --quiet pillow
+
+      - name: Turbo Cache Binari Ollama + Model (0 detik install di run berikutnya!)
+        if: steps.check_pending.outputs.pending != '0'
+        id: ollama_cache
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.ollama
+            ~/.local/ollama
+          key: ollama-turbo-v1-${{ inputs.model || 'gemma3:4b' }}
+          restore-keys: |
+            ollama-turbo-v1-
+
+      - name: Siapkan & jalankan Ollama (Skip install jika sudah ada di cache)
+        if: steps.check_pending.outputs.pending != '0'
+        run: |
+          mkdir -p "$HOME/.local/ollama"
+          export PATH="$HOME/.local/ollama/bin:$PATH"
+          if [ ! -x "$HOME/.local/ollama/bin/ollama" ]; then
+            echo "[FIRST RUN] Memasang binari Ollama sekali saja untuk disimpan ke cache..."
+            curl -fsSL https://ollama.com/install.sh | sh
+            mkdir -p "$HOME/.local/ollama/bin" "$HOME/.local/ollama/lib"
+            cp -a /usr/local/bin/ollama "$HOME/.local/ollama/bin/ollama"
+            if [ -d /usr/local/lib/ollama ]; then
+              cp -a /usr/local/lib/ollama "$HOME/.local/ollama/lib/"
+            fi
+          else
+            echo "[TURBO CACHE HIT] Binari Ollama langsung siap (0 detik install)!"
+            sudo mkdir -p /usr/local/bin /usr/local/lib
+            sudo ln -sf "$HOME/.local/ollama/bin/ollama" /usr/local/bin/ollama
+            if [ -d "$HOME/.local/ollama/lib/ollama" ]; then
+              sudo ln -sfn "$HOME/.local/ollama/lib/ollama" /usr/local/lib/ollama
+            fi
+          fi
+
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:11434/api/tags > /dev/null; then
+              echo "Ollama siap di mesin cloud GitHub."
+              break
+            fi
+            sleep 1
+          done
+
+          MODEL="${{ inputs.model || 'gemma3:4b' }}"
+          if ollama list | awk '{print $1}' | grep -Fxq "$MODEL"; then
+            echo "[TURBO CACHE HIT] Model $MODEL sudah siap di cache (0 detik download)!"
+          else
+            echo "[FIRST RUN] Mengunduh model $MODEL sekali saja untuk disimpan ke cache..."
+            ollama pull "$MODEL"
+          fi
+
+      - name: Jalankan AI Vision Analyzer v3.3 (3 gambar per run)
+        if: steps.check_pending.outputs.pending != '0'
+        run: |
+          MODEL="${{ inputs.model || 'gemma3:4b' }}"
+          SKU_PREFIX="${{ inputs.sku_prefix || 'MLY' }}"
+          HINT="${{ inputs.product_hint || 'Produk furniture kayu suar/trembesi, jati, dan mahoni buatan Mulyoharjo Furniture Jepara.' }}"
+          LIMIT="${{ inputs.limit || '3' }}"
+          python local_vision_analyzer.py \
+            --images-dir images \
+            --output-json products_plan_ai.json \
+            --output-csv katalog_ai.csv \
+            --model "$MODEL" \
+            --sku-prefix "$SKU_PREFIX" \
+            --hint "$HINT" \
+            --limit "$LIMIT" \
+            --max-side 336 \
+            --timeout 420
+
+      - name: Simpan hasil JSON & CSV ke repositori GitHub (smart-merge anti-bentrok)
+        if: steps.check_pending.outputs.pending != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Amankan hasil baru ke folder sementara sebelum sinkronisasi dengan origin/main terbaru
+          rm -rf /tmp/ai_new
+          mkdir -p /tmp/ai_new
+          for f in products_plan_ai.json katalog_ai.csv ai_vision_cache.json sku_registry.json; do
+            if [ -f "$f" ]; then cp "$f" "/tmp/ai_new/$f"; fi
+          done
+
+          LIMIT="${{ inputs.limit || '3' }}"
+          PUSH_OK=0
+          for attempt in 1 2 3 4; do
+            echo "[SYNC] Percobaan simpan #$attempt: tarik origin/main terbaru lalu smart-merge..."
+            git fetch origin main
+            git reset --hard origin/main
+
+            python - << 'PYMERGE'
+          import csv, json
+          from pathlib import Path
+
+          new_dir = Path("/tmp/ai_new")
+
+          def load_json(p: Path, default):
+              if not p.exists():
+                  return default
+              try:
+                  return json.loads(p.read_text(encoding="utf-8"))
+              except Exception:
+                  return default
+
+          # 1. Merge ai_vision_cache.json (dict)
+          rem_cache = load_json(Path("ai_vision_cache.json"), {})
+          new_cache = load_json(new_dir / "ai_vision_cache.json", {})
+          if not isinstance(rem_cache, dict): rem_cache = {}
+          if not isinstance(new_cache, dict): new_cache = {}
+          rem_cache.update(new_cache)
+          Path("ai_vision_cache.json").write_text(json.dumps(rem_cache, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          # 2. Merge sku_registry.json (by_image + used_skus)
+          rem_reg = load_json(Path("sku_registry.json"), {})
+          new_reg = load_json(new_dir / "sku_registry.json", {})
+          if not isinstance(rem_reg, dict): rem_reg = {}
+          if not isinstance(new_reg, dict): new_reg = {}
+          by_img = {}
+          if isinstance(rem_reg.get("by_image"), dict):
+              by_img.update(rem_reg["by_image"])
+          if isinstance(new_reg.get("by_image"), dict):
+              for k, v in new_reg["by_image"].items():
+                  if k not in by_img and str(v).strip():
+                      by_img[k] = v
+          used = set()
+          for src in (rem_reg.get("used_skus") or [], new_reg.get("used_skus") or [], by_img.values()):
+              for s in src:
+                  if str(s).strip():
+                      used.add(str(s).strip().upper())
+          Path("sku_registry.json").write_text(
+              json.dumps({"by_image": by_img, "used_skus": sorted(used)}, ensure_ascii=False, indent=2),
+              encoding="utf-8",
+          )
+
+          # 3. Merge products_plan_ai.json (append-only, pertahankan urutan lama + tambah baru)
+          rem_plan = load_json(Path("products_plan_ai.json"), [])
+          new_plan = load_json(new_dir / "products_plan_ai.json", [])
+          if not isinstance(rem_plan, list): rem_plan = []
+          if not isinstance(new_plan, list): new_plan = []
+
+          merged = []
+          idx_map = {}
+          def img_key(it):
+              fl = it.get("image_files") or []
+              return str(fl[0]).strip().lower() if fl else ""
+
+          for it in rem_plan:
+              if not isinstance(it, dict): continue
+              k = img_key(it)
+              if not k: continue
+              if k not in idx_map:
+                  idx_map[k] = len(merged)
+                  merged.append(it)
+          for it in new_plan:
+              if not isinstance(it, dict): continue
+              k = img_key(it)
+              if not k: continue
+              if k in idx_map:
+                  merged[idx_map[k]] = it
+              else:
+                  idx_map[k] = len(merged)
+                  merged.append(it)
+
+          Path("products_plan_ai.json").write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          # 4. Regenerasi katalog_ai.csv langsung dari hasil merge products_plan_ai.json
+          fieldnames = [
+              "image_file", "seo_slug", "sku", "price", "title", "category", "material",
+              "finishing", "color", "style", "seo_alt", "seo_title", "description", "extra", "labels",
+          ]
+          with Path("katalog_ai.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+              writer = csv.DictWriter(fh, fieldnames=fieldnames)
+              writer.writeheader()
+              for it in merged:
+                  labels = it.get("labels") or []
+                  labels_str = ", ".join(labels) if isinstance(labels, list) else str(labels)
+                  writer.writerow({
+                      "image_file": (it.get("image_files") or [""])[0],
+                      "seo_slug": it.get("seo_slug", ""),
+                      "sku": it.get("sku", ""),
+                      "price": it.get("price", ""),
+                      "title": it.get("title", ""),
+                      "category": it.get("category", ""),
+                      "material": it.get("material", ""),
+                      "finishing": it.get("finishing", ""),
+                      "color": it.get("color", ""),
+                      "style": it.get("style", ""),
+                      "seo_alt": it.get("seo_alt", ""),
+                      "seo_title": it.get("seo_title", ""),
+                      "description": it.get("ai_description", ""),
+                      "extra": it.get("extra", ""),
+                      "labels": labels_str,
+                  })
+          print(f"[MERGE OK] Total produk di katalog: {len(merged)} | Cache: {len(rem_cache)} | SKU: {len(used)}")
+          PYMERGE
+
+            git add products_plan_ai.json katalog_ai.csv ai_vision_cache.json sku_registry.json
+            if git diff --cached --quiet; then
+              echo "Tidak ada perubahan baru untuk di-commit."
+              PUSH_OK=1
+              break
+            fi
+
+            git commit -m "chore(ai): update katalog Mulyoharjo Furniture (${LIMIT} gambar gemma3:4b)"
+            if git push origin main; then
+              echo "[PUSH OK] Berhasil simpan ke GitHub tanpa bentrok!"
+              PUSH_OK=1
+              break
+            fi
+            echo "[RETRY] Ada push lain bersamaan, coba ulang 3 detik lagi..."
+            sleep 3
+          done
+
+          if [ "$PUSH_OK" -ne 1 ]; then
+            echo "[ERROR] Gagal push setelah 4 percobaan."
+            exit 1
+          fi
+
+      - name: Upload hasil sebagai Artifact
+        if: steps.check_pending.outputs.pending != '0'
+        uses: actions/upload-artifact@v7
+        with:
+          name: hasil-ai-mulyoharjo-furniture
+          path: |
+            products_plan_ai.json
+            katalog_ai.csv
+          retention-days: 30
+
+      - name: Estafet otomatis ke batch berikutnya (jika masih ada sisa foto)
+        if: steps.check_pending.outputs.pending != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MODEL="${{ inputs.model || 'gemma3:4b' }}"
+          SKU_PREFIX="${{ inputs.sku_prefix || 'MLY' }}"
+          HINT="${{ inputs.product_hint || 'Produk furniture kayu suar/trembesi, jati, dan mahoni buatan Mulyoharjo Furniture Jepara.' }}"
+          LIMIT="${{ inputs.limit || '3' }}"
+          AUTO_CHAIN="${{ github.event_name != 'workflow_dispatch' || inputs.auto_chain }}"
+          BEFORE="${{ steps.check_pending.outputs.pending }}"
+          REMAINING=$(python local_vision_analyzer.py --images-dir images --model "$MODEL" --count-pending)
+
+          echo "Sisa foto belum dibaca AI: $REMAINING (sebelumnya: $BEFORE)"
+
+          if [ "$AUTO_CHAIN" != "true" ]; then
+            echo "Mode estafet dimatikan (auto_chain=false). Selesai."
+            exit 0
+          fi
+
+          if [ "$REMAINING" -le 0 ]; then
+            echo "Semua foto di folder images/ sudah selesai dibaca AI! Estafet berhenti otomatis."
+            exit 0
+          fi
+
+          if [ "$REMAINING" -ge "$BEFORE" ]; then
+            echo "[STOP AMAN] Jumlah sisa foto tidak berkurang ($BEFORE -> $REMAINING). Estafet dihentikan agar tidak loop terus."
+            exit 0
+          fi
+
+          echo "Masih ada $REMAINING foto tersisa. Memicu run estafet berikutnya..."
+          gh workflow run ai_scan_images.yml \
+            --ref main \
+            -f model="$MODEL" \
+            -f sku_prefix="$SKU_PREFIX" \
+            -f product_hint="$HINT" \
+            -f limit="$LIMIT" \
+            -f auto_chain="true"
