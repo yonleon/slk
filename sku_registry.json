@@ -1,7 +1,9 @@
 {
   "used_skus": [
     "MLY-24M72Q",
+    "MLY-294XRK",
     "MLY-2W8GHX",
+    "MLY-2YFFSF",
     "MLY-5XQT8B",
     "MLY-6A2TZ7",
     "MLY-8LF6KD",
@@ -35,6 +37,7 @@
     "MLY-UPHNFN",
     "MLY-VHYFA3",
     "MLY-XHHSMB",
+    "MLY-Y54ZNU",
     "MLY-ZHC7TN"
   ],
   "by_image": {
@@ -73,6 +76,9 @@
     "pintu (49).webp": "MLY-KSJBQW",
     "pintu (50).webp": "MLY-QQMUT2",
     "pintu (51).webp": "MLY-S7P55U",
-    "pintu (52).webp": "MLY-LEW9GU"
+    "pintu (52).webp": "MLY-LEW9GU",
+    "pintu (53).webp": "MLY-2YFFSF",
+    "pintu (54).webp": "MLY-Y54ZNU",
+    "pintu (55).webp": "MLY-294XRK"
   }
 }
