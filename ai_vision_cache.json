@@ -12406,5 +12406,71 @@
     "model": "gemma3:4b",
     "elapsed_sec": 86.3,
     "from_cache": false
+  },
+  "pintu-klasik (288).jpg::398148::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Suar Ukiran Jepara Live Edge Gold Leaf",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Natural Doff Gold Leaf",
+    "color": "Cokelat Tua (Suar) & Emas (Gold Leaf)",
+    "style": "Klasik Ukir Jepara Live Edge",
+    "description": "Pintu klasik ini menampilkan ukiran detail yang rumit pada kayu suar (trembesi) yang memberikan kesan mewah dan elegan. Finishing natural doff dengan sentuhan gold leaf memberikan kilau yang memanjakan mata. Pintu ini cocok untuk mempercantik ruang tamu atau ruang depan Anda.",
+    "extra": "Dua daun pintu dengan handle besi, tepi live-edge yang unik, cocok untuk interior mewah.",
+    "seo_alt": "Pintu Klasik Kayu Suar Ukiran Jepara Live Edge Gold Leaf Mulyoharjo Furniture",
+    "seo_title": "Pintu Klasik Kayu Suar Gold Leaf Jepara Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-suar-gold-leaf-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "18500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (288).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 108.4,
+    "from_cache": false
+  },
+  "pintu-klasik (289).jpg::359133::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Suar Ukir Jepara Live Edge",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Natural Doff",
+    "color": "Cokelat Tua dengan aksen emas (Gold Leaf)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan desain ukiran rumit pada kayu suar trembesi yang memberikan kesan mewah dan elegan. Pintu ini cocok untuk mempercantik ruangan klasik Anda dengan sentuhan rustic yang memukau. Detail live edge memberikan karakter unik pada pintu ini.",
+    "extra": "Dua daun pintu dengan ukiran detail, tepi live-edge yang alami, handle emas.",
+    "seo_alt": "Pintu Klasik Kayu Suar Ukir Jepara Live Edge Natural Doff, Mulyoharjo Furniture",
+    "seo_title": "Pintu Klasik Kayu Suar Ukir Jepara Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-suar-ukir-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "18500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (289).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 103.1,
+    "from_cache": false
+  },
+  "pintu-klasik (290).jpg::373725::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (dominan), Cokelat Tua (kayu)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan desain ukiran detail yang elegan dengan finishing cat duco putih yang mewah. Pintu ini akan menambah sentuhan kemewahan dan keanggunan pada ruangan Anda. Cocok untuk ruang tamu atau ruang depan yang membutuhkan kesan klasik dan berkelas.",
+    "extra": "Pintu double dengan 2 daun, detail ukiran rumit pada kusen dan daun pintu, handle emas.",
+    "seo_alt": "Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Klasik Kayu Jati Cat Duco Putih - Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-jati-cat-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "12500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (290).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 103.9,
+    "from_cache": false
   }
 }
