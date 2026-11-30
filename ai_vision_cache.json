@@ -11614,5 +11614,71 @@
     "model": "gemma3:4b",
     "elapsed_sec": 119.1,
     "from_cache": false
+  },
+  "pintu-klasik (252).jpg::416243::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Suar Ukir Jepara Gold Leaf",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Gold Leaf",
+    "color": "Cokelat Tua (Mahoni) dengan aksen Gold Leaf",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan ukiran detail yang rumit pada kayu suar (trembesi) berkualitas tinggi. Finishing Gold Leaf memberikan sentuhan mewah dan elegan, cocok untuk mempercantik ruang grand entrance atau ruang tamu bergaya klasik. Pintu ini merupakan karya seni yang memukau.",
+    "extra": "Dua daun pintu dengan detail ukiran yang rumit, cocok untuk mempercantik ruang tamu atau ruang depan mewah.",
+    "seo_alt": "Pintu Klasik Kayu Suar Ukir Jepara Gold Leaf Mulyoharjo Furniture, desain pintu mewah dengan ukiran detail dan finishing gold leaf",
+    "seo_title": "Pintu Klasik Kayu Suar Gold Leaf Jepara Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-suar-gold-leaf-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "18500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (252).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 128.3,
+    "from_cache": false
+  },
+  "pintu-klasik (253).jpg::417732::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (dominan), Emas (aksen)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan detail ukiran yang rumit dan elegan, memberikan sentuhan mewah pada ruangan Anda. Dibuat dari kayu jati berkualitas tinggi dengan finishing cat duco putih yang tahan lama dan memberikan kesan timeless. Pintu ini sangat cocok untuk mempercantik interior rumah Anda dengan gaya klasik yang memukau.",
+    "extra": "Pintu memiliki 2 daun, dengan detail ukiran kepala burung dan motif floral. Handle menggunakan finishing gold leaf.",
+    "seo_alt": "Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Klasik Kayu Jati Cat Duco Putih Jepara",
+    "seo_slug": "pintu-klasik-kayu-jati-cat-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (253).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 123.5,
+    "from_cache": false
+  },
+  "pintu-klasik (254).jpg::431520::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Jati Duco Putih Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (duco), Kayu Jati (natural)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan desain ukiran yang rumit dan detail, terbuat dari kayu jati berkualitas tinggi. Finishing cat duco putih memberikan kesan mewah dan elegan yang sempurna untuk ruang tamu atau ruang depan Anda. Pintu ini akan menambah sentuhan klasik dan berkelas pada interior rumah Anda.",
+    "extra": "Pintu dengan 2 daun, detail ukiran floral, handle besi emas, cocok untuk ruang tamu atau ruang depan.",
+    "seo_alt": "Pintu Klasik Kayu Jati Duco Putih Ukiran Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Klasik Kayu Jati Duco Putih Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-jati-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (254).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 124.1,
+    "from_cache": false
   }
 }
