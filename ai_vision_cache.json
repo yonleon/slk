@@ -14188,5 +14188,71 @@
     "model": "gemma3:4b",
     "elapsed_sec": 117.7,
     "from_cache": false
+  },
+  "pintu-klasik (369).jpg::411186::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (dominan), Cokelat Tua (detail ukiran)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan desain ukiran yang rumit dan detail, memberikan kesan mewah dan elegan. Terbuat dari kayu jati berkualitas tinggi dengan finishing cat duco putih yang memberikan sentuhan klasik dan tahan lama. Pintu ini sangat cocok untuk mempercantik interior rumah Anda.",
+    "extra": "Memiliki dua daun pintu dengan detail ukiran yang rumit dan handle emas. Ideal untuk ruang tamu atau ruang depan yang membutuhkan sentuhan mewah.",
+    "seo_alt": "Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara Mulyoharjo Furniture, desain pintu mewah klasik",
+    "seo_title": "Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-jati-cat-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "HPT",
+    "source_image": "pintu-klasik (369).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 105.0,
+    "from_cache": false
+  },
+  "pintu-klasik (370).jpg::459089::gemma3:4b::v3.3": {
+    "title": "Meja Makan Kayu Suar Trembesi Klasik Ukiran Mulyoharjo",
+    "category": "Meja Makan",
+    "material": "Kayu Mahoni",
+    "finishing": "Natural Doff",
+    "color": "Cokelat Tua, Putih (Cat Duco)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Meja makan panjang ini menampilkan keindahan kayu suar trembesi dengan ukiran klasik yang detail. Finishing natural doff memberikan kesan elegan dan mewah, cocok untuk ruang makan formal atau ballroom. Desainnya yang megah menciptakan suasana istana yang memanjakan.",
+    "extra": "Terdiri dari 12 kursi dengan sandaran tinggi, tepi live-edge yang indah, dan detail emas pada ukiran. Ideal untuk acara-acara spesial atau ruang makan mewah.",
+    "seo_alt": "Meja Makan Kayu Suar Trembesi Klasik Ukiran Jepara, Mulyoharjo Furniture, Warna Cokelat Tua, Finishing Natural Doff, 12 Kursi",
+    "seo_title": "Meja Makan Kayu Suar Klasik Ukiran Jepara Mulyoharjo",
+    "seo_slug": "meja-makan-kayu-suar-klasik-ukiran-jepara",
+    "labels": [
+      "Meja Makan"
+    ],
+    "price": "18500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (370).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 103.6,
+    "from_cache": false
+  },
+  "pintu-klasik (371).jpg::356723::gemma3:4b::v3.3": {
+    "title": "Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih (dominan), Cokelat Tua (detail ukiran)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan ukiran detail yang rumit dengan finishing cat duco putih yang elegan. Pintu ini akan menambah sentuhan mewah dan berkelas pada ruangan Anda. Desainnya yang klasik sangat cocok untuk interior rumah mewah atau ruang tamu yang ingin tampil elegan.",
+    "extra": "Dua daun pintu dengan handle besi emas, cocok untuk ruang tamu atau ruang depan.",
+    "seo_alt": "Pintu Klasik Kayu Jati Cat Duco Putih Ukiran Jepara Mulyoharjo Furniture, pintu mewah klasik dengan detail ukiran rumit",
+    "seo_title": "Pintu Klasik Kayu Jati Cat Duco Putih Mulyoharjo",
+    "seo_slug": "pintu-klasik-kayu-jati-cat-duco-putih",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-klasik (371).jpg",
+    "model": "gemma3:4b",
+    "elapsed_sec": 98.7,
+    "from_cache": false
   }
 }
