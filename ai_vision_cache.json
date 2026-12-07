@@ -14826,5 +14826,27 @@
     "model": "gemma3:4b",
     "elapsed_sec": 134.9,
     "from_cache": false
+  },
+  "pintu-kayu-jati-krem-duco-jepara.webp::26188::gemma3:4b::v3.3": {
+    "title": "Pintu Kayu Jati Duco Krem Jepara Klasik Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Cat Duco Krem",
+    "color": "Krem",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu kayu jati dengan finishing cat duco krem memberikan kesan elegan dan mewah. Detail ukiran yang rumit menambah nilai artistik pada pintu ini. Pintu ini cocok untuk mempercantik rumah Anda dengan gaya klasik yang timeless.",
+    "extra": "Memiliki handle samping dan jendela kaca dengan ornamen dekoratif. Ideal untuk ruang tamu atau ruang keluarga.",
+    "seo_alt": "Pintu Kayu Jati Duco Krem Ukiran Jepara Klasik Mulyoharjo Furniture",
+    "seo_title": "Pintu Jati Duco Krem Ukiran Jepara - Mulyoharjo",
+    "seo_slug": "pintu-jati-duco-krem-ukiran-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "7500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-kayu-jati-krem-duco-jepara.webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 118.1,
+    "from_cache": false
   }
 }
