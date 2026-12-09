@@ -14848,5 +14848,27 @@
     "model": "gemma3:4b",
     "elapsed_sec": 118.1,
     "from_cache": false
+  },
+  "pintu-kayu-suar-ukiran-cokelat-tua.webp::37912::gemma3:4b::v3.3": {
+    "title": "Pintu Kayu Suar Ukiran Cokelat Tua Mulyoharjo Jepara",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Doff",
+    "color": "Cokelat Tua",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu kayu suar ini menampilkan ukiran detail yang rumit dan elegan, memberikan sentuhan klasik pada interior Anda. Warna cokelat tua alami kayu suar yang solid semakin mempercantik tampilan pintu. Pintu ini cocok untuk mempercantik rumah Anda dengan gaya tradisional yang mewah.",
+    "extra": "Dilengkapi handle besi finishing hitam, cocok untuk ruang tamu atau ruang depan.",
+    "seo_alt": "Pintu Kayu Suar Ukiran Cokelat Tua Ukiran Klasik Jepara Mulyoharjo Furniture",
+    "seo_title": "Pintu Kayu Suar Ukiran Cokelat Tua - Mulyoharjo",
+    "seo_slug": "pintu-kayu-suar-ukiran-cokelat-tua",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "8500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-kayu-suar-ukiran-cokelat-tua.webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 123.9,
+    "from_cache": false
   }
 }
