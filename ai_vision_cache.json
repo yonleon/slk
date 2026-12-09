@@ -14870,5 +14870,27 @@
     "model": "gemma3:4b",
     "elapsed_sec": 123.9,
     "from_cache": false
+  },
+  "pintu-ukir-kayu-suar-coklat-tua-jepara.webp::53698::gemma3:4b::v3.3": {
+    "title": "Pintu Ukir Kayu Suar Coklat Tua Jepara Klasik Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Jati",
+    "finishing": "Natural Doff",
+    "color": "Coklat Tua",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu ukir klasik ini menampilkan detail ukiran rumit pada kayu suar (trembesi) yang memberikan sentuhan elegan dan mewah. Pintu dengan desain arsitektur Eropa ini cocok untuk mempercantik rumah Anda dengan gaya timeless. Pintu ini memiliki handle gagang tradisional yang menambah kesan klasik.",
+    "extra": "Tepi live-edge memberikan kesan alami dan unik. Cocok untuk ruang tamu atau ruang depan yang membutuhkan sentuhan mewah.",
+    "seo_alt": "Pintu Ukir Kayu Suar Coklat Tua Jepara Klasik dengan Ukiran Rumit Mulyoharjo Furniture",
+    "seo_title": "Pintu Ukir Kayu Suar Coklat Tua Jepara",
+    "seo_slug": "pintu-ukir-kayu-suar-coklat-tua-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "12500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-ukir-kayu-suar-coklat-tua-jepara.webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 124.6,
+    "from_cache": false
   }
 }
