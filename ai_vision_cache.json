@@ -14892,5 +14892,27 @@
     "model": "gemma3:4b",
     "elapsed_sec": 124.6,
     "from_cache": false
+  },
+  "pintu-duco-krem-ukir-mahoni-jepara.webp::31648::gemma3:4b::v3.3": {
+    "title": "Pintu Duco Krem Ukir Mahoni Jepara Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Krem",
+    "color": "Krem, Cokelat Tua (Aksen Ukiran)",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu duco krem ini menampilkan ukiran mahoni yang detail dan elegan, khas desain klasik Jepara. Pintu ini memberikan sentuhan mewah dan berkelas pada ruangan Anda. Cocok untuk mempercantik rumah atau bangunan Anda dengan gaya timeless.",
+    "extra": "Dua daun pintu dengan detail ukiran floral yang rumit. Handle pintu standar.",
+    "seo_alt": "Pintu Duco Krem Ukiran Mahoni Jepara, Ukiran Floral Klasik, Mulyoharjo Furniture",
+    "seo_title": "Pintu Duco Krem Ukir Mahoni Jepara",
+    "seo_slug": "pintu-duco-krem-ukir-mahoni-jepara",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "8500000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-duco-krem-ukir-mahoni-jepara.webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 90.6,
+    "from_cache": false
   }
 }
