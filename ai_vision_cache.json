@@ -14958,5 +14958,27 @@
     "model": "gemma3:4b",
     "elapsed_sec": 82.7,
     "from_cache": false
+  },
+  "pintu-kayu-suar-putih-ukir-klasik.webp::18828::gemma3:4b::v3.3": {
+    "title": "Pintu Kayu Suar Ukir Klasik Putih Mulyoharjo",
+    "category": "Pintu",
+    "material": "Kayu Mahoni",
+    "finishing": "Cat Duco Putih",
+    "color": "Putih",
+    "style": "Klasik Ukir Jepara",
+    "description": "Pintu klasik ini menampilkan desain ukiran yang detail dan elegan, terbuat dari kayu suar trembesi yang berkualitas tinggi. Finishing cat duco putih memberikan kesan mewah dan timeless, cocok untuk mempercantik rumah Anda. Pintu ini memiliki dimensi yang standar dan cocok untuk berbagai ruangan.",
+    "extra": "Dilengkapi handle standar, tepi papan lurus, cocok untuk ruang tamu atau kamar tidur.",
+    "seo_alt": "Pintu Kayu Suar Ukir Klasik Putih Mulyoharjo Furniture Jepara, desain ukiran detail, finishing cat duco",
+    "seo_title": "Pintu Kayu Suar Putih Ukir Klasik - Mulyoharjo",
+    "seo_slug": "pintu-kayu-suar-putih-ukir-klasik",
+    "labels": [
+      "Pintu"
+    ],
+    "price": "3850000",
+    "sku_prefix": "KOD",
+    "source_image": "pintu-kayu-suar-putih-ukir-klasik.webp",
+    "model": "gemma3:4b",
+    "elapsed_sec": 57.0,
+    "from_cache": false
   }
 }
